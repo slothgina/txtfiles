@@ -1,0 +1,14 @@
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\bin\Debug\net9.0\Files_M1.exe
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\bin\Debug\net9.0\Files_M1.deps.json
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\bin\Debug\net9.0\Files_M1.runtimeconfig.json
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\bin\Debug\net9.0\Files_M1.dll
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\bin\Debug\net9.0\Files_M1.pdb
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.AssemblyInfoInputs.cache
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.AssemblyInfo.cs
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.csproj.CoreCompileInputs.cache
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.dll
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\refint\Files_M1.dll
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.pdb
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\Files_M1.genruntimeconfig.cache
+C:\Users\ginag\Downloads\LP5SampleApps\Files_M1\Starter\obj\Debug\net9.0\ref\Files_M1.dll

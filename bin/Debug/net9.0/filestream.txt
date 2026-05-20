@@ -1,0 +1,22 @@
+TransactionId,TransactionType,TransactionDate,TransactionTime,PriorBalance,TransactionAmount,SourceAccountNumber,TargetAccountNumber,Description
+be42f460-f7b6-4fce-a1b2-b1447fa3f05d,Withdraw,3/1/2025,12:00 PM,5000.00,2986.10,18824351,18824351,Rent payment
+e08fc9ee-2bcd-4d26-86eb-d36ba5fa73d7,Withdraw,3/1/2025,9:00 PM,2013.90,195.00,18824351,18824351,Debit card purchase
+5ba45966-1fba-4d83-a5ff-c4e01302f6a3,Withdraw,3/3/2025,8:00 AM,1818.90,400.00,18824351,18824351,Withdraw for expenses
+69761899-a317-489c-b26f-53e01a27cbe8,Bank Fee,3/3/2025,12:00 PM,1418.90,50.00,18824351,18824351,-(BANK FEE)
+edb1804e-3008-4754-b045-c7aaaf069122,Bank Refund,3/5/2025,12:00 PM,1368.90,100.00,18824351,18824351,Refund for overcharge -(BANK REFUND)
+cd9ab9ca-369f-4231-9381-cd25ab37ed50,Withdraw,3/8/2025,9:00 PM,1468.90,187.00,18824351,18824351,Debit card purchase
+c829717d-39f4-4142-9886-34ec034c7659,Withdraw,3/10/2025,8:00 AM,1281.90,400.00,18824351,18824351,Withdraw for expenses
+3c2d0e7c-5ceb-41a8-8734-f03b182d53b5,Bank Fee,3/10/2025,12:00 PM,881.90,50.00,18824351,18824351,-(BANK FEE)
+19af4044-3171-4f5d-91d7-b0e4e4b3f1f5,Deposit,3/14/2025,12:00 PM,831.90,3937.00,18824351,18824351,Bi-monthly salary deposit
+bfc07216-f119-4297-a44f-05f27a381ad5,Withdraw,3/15/2025,9:00 PM,4768.90,170.00,18824351,18824351,Debit card purchase
+923f3afe-683a-4f70-8940-0b764df0f362,Withdraw,3/17/2025,8:00 AM,4598.90,400.00,18824351,18824351,Withdraw for expenses
+d8e4fc7f-a796-413d-9f07-08cd33d4f92d,Withdraw,3/20/2025,12:00 PM,4198.90,66.00,18824351,18824351,Auto-pay waste management bill
+e7b4de19-20a8-48a6-bd9d-a0a18b71465c,Withdraw,3/20/2025,12:00 PM,4132.90,86.00,18824351,18824351,Auto-pay water and sewer bill
+591e2dc0-82e5-4914-8650-b1b579b47cd6,Withdraw,3/20/2025,12:00 PM,4046.90,134.00,18824351,18824351,Auto-pay gas and electric bill
+74886a2b-89d7-417d-a6dd-26f64f3fc364,Withdraw,3/20/2025,12:00 PM,3912.90,149.00,18824351,18824351,Auto-pay health club membership
+9b981ec1-f2a4-43c3-bca5-a20a2f233d22,Withdraw,3/22/2025,9:00 PM,3763.90,216.00,18824351,18824351,Debit card purchase
+8448d514-fe08-49bd-a113-24cc82155fc2,Withdraw,3/24/2025,8:00 AM,3547.90,400.00,18824351,18824351,Withdraw for expenses
+d36e86b8-aa2d-4e96-9ecd-ef658689ea49,Withdraw,3/31/2025,12:00 PM,3147.90,1504.25,18824351,18824351,Auto-pay credit card bill
+9b4caac5-692d-4e7a-b9dc-d8d9f987330e,Deposit,3/31/2025,12:00 PM,1643.65,3937.00,18824351,18824351,Bi-monthly salary deposit
+f333c056-d9ea-4729-ad02-99048c455caf,Transfer,3/31/2025,12:00 PM,5580.65,900.00,18824351,18824351,Transfer from checking to savings account-(TRANSFER)
+6cbcd3ac-575b-47cd-88a1-217268a7d2ee,Transfer,3/31/2025,12:00 PM,15000.00,900.00,18824352,18824352,Transfer from checking to savings account-(TRANSFER)
